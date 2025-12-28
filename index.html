@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anirudh Kamaraj - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cover Page (Hydejack Style) -->
+    <div id="cover-page" class="cover-page">
+        <div class="cover-content">
+            <div class="cover-text">
+                <h1 class="cover-title">
+                    <span class="cover-name">Anirudh Kamaraj Vobbilisetty</span>
+                    <span class="cover-subtitle">Computer Science Graduate Student</span>
+                </h1>
+                <p class="cover-description">
+                    I am a Computer Science graduate student at Georgia Tech specializing in Machine Learning and a researcher in the Systems for AI Lab, focused on MLSys and large-scale LLM inference. My work spans KV-cache optimization, GPU programming, distributed training and serving, and model benchmarking. Previously, I worked for 3+ years as SMTS at Oracle on large-scale vector database systems and interned as an Applied AI Engineer at ServiceNow and Crosscope.
+                   
+                </p>
+                <div class="cover-buttons">
+                    <button class="cover-btn primary" onclick="scrollToContent()">
+                        <span>Enter Site</span>
+                        <i class="fas fa-arrow-down"></i>
+                    </button>
+                    <button class="cover-btn secondary" onclick="scrollToContact()">
+                        <span>Get In Touch</span>
+                        <i class="fas fa-envelope"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="cover-visual">
+                <div class="cover-avatar">
+                    <img src="Profile.jpeg" alt="Anirudh Kamaraj" class="profile-image">
+                </div>
+                <div class="cover-decoration">
+                    <div class="floating-element" style="--delay: 0s">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="floating-element" style="--delay: 1s">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="floating-element" style="--delay: 2s">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="cover-background">
+            <div class="bg-pattern"></div>
+            <div class="bg-gradient"></div>
+        </div>
+    </div>
+
+    <!-- Sidebar Navigation (appears after scroll) -->
+    <nav id="sidebar-nav" class="sidebar-nav">
+                    <div class="sidebar-header">
+                <div class="sidebar-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <h3 class="sidebar-name">Anirudh Kamaraj</h3>
+                <p class="sidebar-title">Computer Science Graduate Student</p>
+            </div>
+        <ul class="sidebar-menu">
+            <li><a href="#home" class="sidebar-link active">Home</a></li>
+            <li><a href="#about" class="sidebar-link">About</a></li>
+            <li><a href="#education" class="sidebar-link">Education</a></li>
+            <li><a href="#experience" class="sidebar-link">Experience</a></li>
+            <li><a href="#projects" class="sidebar-link">Projects</a></li>
+            <li><a href="#skills" class="sidebar-link">Skills</a></li>
+            <li><a href="#achievements" class="sidebar-link">Achievements</a></li>
+            <li><a href="#contact" class="sidebar-link">Contact</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <div class="social-links">
+                <a href="https://github.com/anirudh-qual" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/anirudh-kamaraj-vobbilisetty-a620351b3/" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:anirudhv2805@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main-content">
+
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                                    <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">Anirudh Kamaraj</span>
+                </h1>
+                <p class="hero-subtitle">MS Computer Science Student | LLM Inference & Distributed Systems</p>
+                <p class="hero-description">
+                    I am a Computer Science graduate student at Georgia Tech specializing in Machine Learning and a researcher in the Systems for AI Lab, focused on MLSys and large-scale LLM inference. My work spans KV-cache optimization, GPU programming, distributed training and serving, and model benchmarking. Previously, I worked for 3+ years as SMTS at Oracle on large-scale vector database systems and interned as an Applied AI Engineer at ServiceNow and Crosscope.
+                </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <img src="Profile.jpeg" alt="Anirudh Kamaraj" class="profile-image">
+                        </div>
+                        <div class="profile-info">
+                            <h3>Anirudh Kamaraj</h3>
+                            <p>Computer Science Graduate Student</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            I'm a Master's student in Computer Science at Georgia Tech, specializing in Machine Learning systems and LLM infrastructure. I build production-ready systems for large-scale LLM inference, focusing on efficiency, scalability, and reliability.
+                            Currently, I work on KV-cache optimization for disaggregated inference, GPU programming, and distributed training/serving of merged models
+                        </p>
+                        <p>
+                            Before grad school, I spent 3+ years at Oracle as a Senior Member of Technical Staff, working on 23ai BaseDB and ExaDB Exascale(globally distributed, sharded vector database systems).                            I've also interned at ServiceNow and Crosscope, working on NLP solutions for audit creation, time-series forecasting for resource optimization, and large-scale image processing pipelines on AWS.
+
+                        </p>
+
+                        <p>
+                            I'm seeking summer internships in ML systems, LLM infrastructure, and ML engineering.
+                        </p>
+
+                        <div class="about-stats">
+                            <div class="stat">
+                                <h3>4.0</h3>
+                                <p>GPA at Georgia Tech</p>
+                            </div>
+                            <div class="stat">
+                                <h3>3+</h3>
+                                <p>Years Experience</p>
+                            </div>
+                            <div class="stat">
+                                <h3>2x Institute Merit Scholarship</h3>
+                                <p>NITW </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="education-timeline">
+                    <div class="education-item">
+                        <div class="education-header">
+                            <div class="education-institution">
+                                <div class="institution-logo">
+                                    <img src="GT1.png" alt="Georgia Tech" class="institution-image">
+                                </div>
+                                <div class="institution-info">
+                                    <h3>Master of Science in Computer Science</h3>
+                                    <h4>Georgia Institute of Technology</h4>
+                                </div>
+                            </div>
+                            <div class="education-period">
+                                <span>Aug 2025 – Dec 2027</span>
+                                <span>Atlanta, GA</span>
+                            </div>
+                        </div>
+                        <div class="education-details">
+                            <p><strong>GPA:</strong> 4.0/4.0</p>
+                            <p><strong>Specialization:</strong> Machine Learning</p>
+                            <p><strong>Relevant Coursework:</strong> Machine Learning, Systems for ML, Deep Learning, Distributed Systems, Big Data Systems and Analytics</p>
+                        </div>
+                    </div>
+
+                    <div class="education-item">
+                        <div class="education-header">
+                            <div class="education-institution">
+                                <div class="institution-logo">
+                                    <img src="NITW.png" alt="NITW" class="institution-image">
+                                </div>
+                                <div class="institution-info">
+                                    <h3>Bachelor of Technology in Electronics and CommunicationEngineering</h3>
+                                    <h4>National Institute of Technology Warangal</h4>
+                                </div>
+                            </div>
+                            <div class="education-period">
+                                <span>Aug 2018 – May 2022</span>
+                                <span>Warangal, India</span>
+                            </div>
+                        </div>
+                        <div class="education-details">
+                            <p><strong>GPA:</strong> 3.72/4.0</p>
+                            <p><strong>Focus:</strong> Software Engineering and ML</p>
+                            <p><strong>Relevant Coursework:</strong> Data Structures, Algorithms, Object Oriented Programming, Web Development, Neural Networks</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience">
+            <div class="container">
+                <h2 class="section-title">Experience</h2>
+                <div class="experience-timeline">
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="experience-company">
+                                <div class="company-logo">
+                                    <img src="GT1.png" alt="Georgia Tech" class="company-image">
+                                </div>
+                                <div class="company-info">
+                                    <h3>Graduate Researcher</h3>
+                                    <h4>Systems for AI Lab, Georgia Tech</h4>
+                                </div>
+                            </div>
+                            <div class="experience-period">
+                                <span>Aug 2025 – Present</span>
+                                <span>Atlanta, GA</span>
+                            </div>
+                        </div>
+                        <div class="experience-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">PyTorch</span>
+                            <span class="tech-tag">Hugging Face</span>
+                            <span class="tech-tag">W&B</span>
+                            <span class="tech-tag">vLLM</span>
+                            <span class="tech-tag">LLM inference</span>
+                            <span class="tech-tag">Knowledge Distillation</span>
+
+                        </div>
+                        <div class="experience-description">
+                            <ul>
+                                <li>Disaggregated prefill and decode stages of <strong>disaggregated LLM inference</strong> using two different LLMs (e.g., Llama-3-3B-Instruct and Llama-3-1B-Instruct)</li>
+                                <li>Created a hybrid network using <strong>stitch-layers</strong> to transfer KV cache between prefill and decode during inference</li>
+                                <li> Two stage training: a) stitch-layer warmup between the predicted and actual KV caches b) end-to-end <strong>LoRA</strong> based finetuning.</li>
+                                <li>Benchmarked performance using hf lm-eval harness and observed interpolation in <strong>rouge</strong> and <strong>BLEU</strong> scores for different LLM series (e.g., Llama, Qwen, Minitron)</li>
+
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="experience-company">
+                                <div class="company-logo">
+                                    <img src="GT1.png" alt="Georgia Tech" class="company-image">
+                                </div>
+                                <div class="company-info">
+                                    <h3>Teaching Assistant</h3>
+                                    <h4>Georgia Tech - CS 6200: Graduate Operating Systems</h4>
+                                </div>
+                            </div>
+                            <div class="experience-period">
+                                <span>Aug 2025 – Present</span>
+                                <span>Atlanta, GA</span>
+                            </div>
+                        </div>
+                        <div class="experience-tech">
+                            <span class="tech-tag">Operating Systems</span>
+                            <span class="tech-tag">Multi-threading</span>
+                            <span class="tech-tag">Inter Process Communication</span>
+                            <span class="tech-tag">Distributed File Systems</span>
+                            <span class="tech-tag">gRPC</span>
+                            <span class="tech-tag">C++</span>
+                            <span class="tech-tag">C</span>
+
+                        </div>
+                        <div class="experience-description">
+                            <ul>
+                                <li>Assisting over <strong>1100 students</strong> in the Graduate Operating Systems course(CS6200) with projects, assignments and exams..</li>
+                                <li>Projects cover topics such as shared memory and Linux <strong> IPC, multi-threading, concurrency, gRPC</strong>.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="experience-company">
+                                <div class="company-logo">
+                                    <img src="Oracle.png" alt="Oracle" class="company-image">
+                                </div>
+                                <div class="company-info">
+                                    <h3>Senior Member of Technical Staff</h3>
+                                    <h4>Oracle</h4>
+                                </div>
+                            </div>
+                            <div class="experience-period">
+                                <span>July 2022 – Aug 2025</span>
+                                <span>Bangalore, India</span>
+                            </div>
+                        </div>
+                        <div class="experience-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">PL/SQL</span>
+                            <span class="tech-tag">Vector Databases</span>
+                            <span class="tech-tag">Spring</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Oracle Cloud Infrastructure</span>
+                            <span class="tech-tag">Shell script</span>
+                            <span class="tech-tag">Async Programming</span>
+                            <span class="tech-tag">OOP</span>
+                            <span class="tech-tag">Agile</span>
+                            <span class="tech-tag">Leadership</span>
+
+
+                        </div>
+                        <div class="experience-description">
+                            <ul>
+                                <li> Designed and built a service orchestration layer in <strong>Java (Spring Boot)</strong> for Oracle ExaDB-XS that unified patching, backup/recovery, Data Guard, and rollback workflows across multiple teams, reducing release cycle time by <strong>50%</strong></li>
+                                <li>Built a priority based resource pooling service in <strong>Python</strong> to manage shared cloud database instances across teams, automating allocation and lifecycle management and reducing infrastructure costs by <strong>30%</strong>.</li>
+                                <li>Migrated <strong>10+</strong> legacy Perl services to a multi-threaded Java platform, increasing throughput by <strong>25%</strong>.</li>
+                                
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="experience-company">
+                                <div class="company-logo">
+                                    <img src="ServiceNow.png" alt="ServiceNow" class="company-image">
+                                </div>
+                                <div class="company-info">
+                                    <h3>Machine Learning Engineer Intern</h3>
+                                    <h4>Cloud ML Team</h4>
+                                </div>
+                            </div>
+                            <div class="experience-period">
+                                <span>May 2021 – July 2021</span>
+                                <span>Hyderabad, India</span>
+                            </div>
+                        </div>
+                        <div class="experience-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">XGBoost</span>
+                            <span class="tech-tag">NLTK</span>
+                            <span class="tech-tag">XGBoost</span>
+                            <span class="tech-tag">ARIMA</span>
+                            <span class="tech-tag">Numpy</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Matplotlib</span>
+                        </div>
+                        <div class="experience-description">
+                            <ul>
+                                <li>Built an <strong>NLP</strong> based audit recommendation system to reduce audit creation time by surfacing similar audits based on business requirements.</li>
+                                <li>Developed time-series forecasting models (ARIMA) to predict customer clone requests and database utilization across <strong>20,000+</strong> instances, achieving <0.5 MAE for <strong>70%</strong> of instances.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="experience-company">
+                                <div class="company-logo">
+                                    <img src="crosscope.jpeg" alt="Crosscope" class="company-image">
+                                </div>
+                                <div class="company-info">
+                                    <h3>Data Science Intern</h3>
+                                    <h4>Crosscope</h4>
+                                </div>
+                            </div>
+                            <div class="experience-period">
+                                <span>Oct 2020 – Feb 2021</span>
+                                <span>Remote</span>
+                            </div>
+                        </div>
+                        <div class="experience-tech">
+                            <span class="tech-tag">AWS Cloud</span>
+                            <span class="tech-tag">AWS S3</span>
+                            <span class="tech-tag">AWS Lambda</span>
+                            <span class="tech-tag">AWS Step Functions</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Matplotlib</span>
+                        </div>
+                        <div class="experience-description">
+                            <ul>
+                                <li>Developed serverless <strong>AWS Lambda</strong> workflows for cancer prediction on whole-slide pathology images, processing <strong>10K+</strong> slides weekly and scaling to several gigabyte-scale medical data.</li>
+                                <li>Automated inference pipelines through <strong>AWS Step Functions</strong> that improve throughput by <strong>3x</strong> and integrated CI/CD
+using CodePipeline for seamless deployment and monitoring.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+            
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                                    <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Distributed Training Strategies</h3>
+                        <p>Individually implemented and benchmarked data(DDP), tensor(FSDP), and pipeline parallelism with 1F1B scheduling,to optimize
+compute memory trade-offs, achieving up to 83% MFU with <12 GB per GPU memory usage.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Pytorch</span>
+                            <span class="tech-tag">NCCL</span>
+                            <span class="tech-tag">DDP</span>
+                            <span class="tech-tag">FSDP</span>
+                            <span class="tech-tag">ZERO3 Optimizer</span>
+                            <span class="tech-tag">MegaTron</span>
+
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/anirudh-qual/Training_puzzles/tree/main/lab2-main" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Flash Attention in Triton</h3>
+                        <p>Implemented optimized FlashAttention v2 kernels (causal & non-causal) in Triton, achieving 2.98x speedups over
+PyTorch baselines through register-level tiling and fused Online Softmax</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Triton</span>
+                            <span class="tech-tag">FlashAttention</span>
+                            <span class="tech-tag">Online Softmax</span>
+                            <span class="tech-tag">GPU Programming</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/anirudh-qual/Flash-Attention" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                    <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Distributed Sharded KV Store with Multi-Group Transactions</h3>
+                        <p>A Google Spanner-inspired distributed key-value store supporting 1000+ concurrent transactions with sub-10ms latency. Implemented MultiPaxos consensus algorithm for linearizability across replica groups and two-phase commit protocol for multi-key transactions spanning multiple shards. Features a ShardMaster service for dynamic load rebalancing through Join, Leave, Move, and Query operations, ensuring high availability and consistency in a distributed environment.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Multi Paxos</span>
+                            <span class="tech-tag">Two-Phase Commit</span>
+                            <span class="tech-tag">Distributed Systems</span>
+                            <span class="tech-tag">Fault Tolerance</span>
+                            <span class="tech-tag">Sharding</span>
+                            <span class="tech-tag">Replication</span>
+
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Movie Reviews and recommendation website</h3>
+                        <p>Deployed on AWS EC2 with Apache Virtual Hosting, DNS configuration, and Elastic IP mapping. Built using a full-stack architecture with Node.js, JavaScript, Bootstrap, and CSS. Implemented DevOps practices including version control and server configuration management.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">AWS EC2</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Bootstrap</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">Apache</span>
+                        </div>
+                        <!-- Project links will be added later -->
+                    </div>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <div class="skills-container">
+                    <div class="skills-row">
+                        <div class="skill-group">
+                            <h3><i class="fas fa-code"></i> Programming & Data</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">Java</span>
+                                <span class="skill-tag">C++</span>
+                                <span class="skill-tag">Pyspark</span>
+                                <span class="skill-tag">SQL</span>
+                                <span class="skill-tag">Shell Scripting</span>
+                                <span class="skill-tag">MySQL</span>
+                                <span class="skill-tag">FAISS</span>
+                                <span class="skill-tag">Perl</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-group">
+                            <h3><i class="fas fa-brain"></i> AI/ML </h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">PyTorch</span>
+                                <span class="skill-tag">Triton</span>
+                                <span class="skill-tag">vLLM</span>
+                                <span class="tech-tag">CUDA</span>
+                                <span class="skill-tag">Scikit-learn</span>
+                                <span class="skill-tag">HuggingFace</span>
+                                <span class="skill-tag">Transformers</span>
+                                <span class="skill-tag">Pydantic</span>
+                                <span class="skill-tag">Prompt Engineering</span>
+                                <span class="skill-tag">pandas</span>
+                                <span class="skill-tag">numpy</span>
+                                <span class="skill-tag">W&B</span>
+                                <span class="skill-tag">Deep Speed</span>
+                                <span class="skill-tag">Matplotlib</span>
+                                <span class="skill-tag">MegaTron</span>
+
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skills-row">
+                        <div class="skill-group">
+                            <h3><i class="fas fa-cloud"></i> Cloud & Infrastructure</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">AWS(EC2, S3, Lambda, Step Functions)</span>
+                                <span class="skill-tag">Oracle Cloud Infrastructure</span>
+                                <span class="skill-tag">Docker</span>
+                                <span class="skill-tag">Kubernetes</span>
+                                <span class="skill-tag">Terraform</span>
+                                <span class="skill-tag">Linux</span>
+                            </div>
+                        </div>
+
+                         <div class="skill-group">
+                            <h3><i class="fas fa-tools"></i> Web </h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">FastAPI</span>
+                                <span class="skill-tag">gRPC</span>
+                                <span class="skill-tag">Node.js</span>
+                                <span class="skill-tag">REST API</span>
+                                <span class="skill-tag">Git</span>
+                                <span class="skill-tag">CI/CD</span>
+                                <span class="skill-tag">asyncio</span>
+                                 <span class="skill-tag">MicroServices</span>
+                                <span class="skill-tag">React</span>
+                                <span class="skill-tag">Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skills-row">
+                        <div class="skill-group">
+                            <h3><i class="fas fa-users"></i> Management & Collaboration</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Scrum</span>
+                                <span class="skill-tag">Agile</span>
+                                <span class="skill-tag">Jira</span>
+                                <span class="skill-tag">Confluence</span>
+                            </div>
+                        </div>
+                        
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements">
+            <div class="container">
+                <h2 class="section-title">Achievements & Extra-curriculars</h2>
+                <div class="achievements-content">
+                    <div class="achievements-grid">
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            
+                            <div class="achievement-content">
+                                <h3>GTA fellowship</h3>
+                                <strong>Fully funded</strong> graduated studies through GTA fellowship for academic excellence at Georgia Tech.
+                            </div>
+
+                            
+
+                           
+
+                        </div>
+                        
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <i class="fas fa-microphone"></i>
+                            </div>
+                           <div class="achievement-content">
+                                <h3>Institute Merit Scholarship</h3>
+                                Among top 0.5% of students to receive the <strong>Institute Merit Scholarship</strong> for academic excellence at NITW for 2 consecutive years.
+                            </div>
+                        </div>
+                        
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                             <div class="achievement-content">
+                                <h3>Joint Entrance Examination (JEE)</h3>
+                                Acheived a rank of 4126 among more than 1 million students in the <strong>JEE 2018 </strong> exam for admission to NITs and IITs across India.
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Connect</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Let's Connect!</h3>
+                        <p>I'm broadly interested in working on large-scale systems and infrastructure, specifically at the intersection of ML systems and <strong>LLM inference</strong>. Feel free to reach out if you want to collaborate, discuss research, <strong>hire me</strong>, or just say hello!</p>
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <i class="fas fa-envelope"></i>
+                                <span>anirudhv2805@gmail.com</span>
+                            </div>
+                            <div class="contact-method">
+                                <i class="fab fa-linkedin"></i>
+                                <span>linkedin.com/in/anirudh-kamaraj-vobbilisetty-a620351b3/</span>
+                            </div>
+                            <div class="contact-method">
+                                <i class="fab fa-github"></i>
+                                <span>github.com/anirudh-qual</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                                    <div class="footer-section">
+                    <h3>Anirudh Kamaraj Vobbilisetty</h3>
+                    <p>MS Computer Science Student at Georgia Tech</p>
+                </div>
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#projects">Projects</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Connect</h4>
+                                            <div class="social-links">
+                        <a href="https://github.com/anirudh-qual"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/anirudh-kamaraj-vobbilisetty-a620351b3/"><i class="fab fa-linkedin"></i></a>
+                        <a href="mailto:anirudhv2805@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Anirudh Kamaraj Vobbilisetty. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+          <script src="script.js"></script>
+  </body>
+  </html> 
